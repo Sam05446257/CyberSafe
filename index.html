@@ -1,0 +1,327 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberSafe | Security Toolkit</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+    <h2>🛡️ CyberSafe</h2>
+
+    <p class="side-label">MAIN MENU</p>
+
+    <a href="#dashboard">🏠 Dashboard</a>
+    <a href="#password">🔐 Password Security</a>
+    <a href="#url-checker">🔎 URL Analyzer</a>
+    <a href="#phishing">🎣 Phishing Simulator</a>
+    <a href="#assessment">📊 Security Assessment</a>
+    <a href="#learning">📚 Learning Centre</a>
+
+    <div class="sidebar-note">
+        <strong>Stay Protected!</strong>
+        <p>Learn. Identify. Prevent.</p>
+    </div>
+
+</aside>
+
+
+<!-- MAIN CONTENT -->
+<main class="main-content">
+
+    <!-- DASHBOARD -->
+    <section id="dashboard">
+
+        <div class="topbar">
+            <div>
+                <h1>Cybersecurity Dashboard</h1>
+                <p>Welcome to your personal online safety toolkit.</p>
+            </div>
+            <span class="status">● Educational Platform</span>
+        </div>
+
+        <div class="hero">
+            <h1>Protect Yourself in the Digital World</h1>
+            <p>
+                Explore cybersecurity tools, identify online risks
+                and improve your digital safety.
+            </p>
+            <a href="#password" class="primary-btn">
+                Explore Security Tools
+            </a>
+        </div>
+
+        <h2 class="section-title">Security Toolkit</h2>
+
+        <div class="tool-grid">
+
+            <a href="#password" class="tool-card">
+                <span>🔐</span>
+                <h3>Password Security</h3>
+                <p>Check password strength and generate secure passwords.</p>
+            </a>
+
+            <a href="#url-checker" class="tool-card">
+                <span>🔎</span>
+                <h3>URL Analyzer</h3>
+                <p>Identify suspicious patterns in website addresses.</p>
+            </a>
+
+            <a href="#phishing" class="tool-card">
+                <span>🎣</span>
+                <h3>Phishing Simulator</h3>
+                <p>Learn to recognize suspicious emails and messages.</p>
+            </a>
+
+            <a href="#assessment" class="tool-card">
+                <span>📊</span>
+                <h3>Security Assessment</h3>
+                <p>Evaluate your online safety habits.</p>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- PASSWORD SECURITY -->
+    <section id="password" class="tool-section">
+
+        <h2>Password Security Checker</h2>
+
+        <p>
+            Check the strength of a sample password and learn
+            how to create stronger passwords.
+        </p>
+
+        <div class="tool-panel">
+
+            <label for="passwordInput">Enter a sample password</label>
+
+            <input
+                type="password"
+                id="passwordInput"
+                placeholder="Enter a sample password"
+                autocomplete="off"
+            >
+
+            <div id="passwordResult">
+                Password analysis will appear here.
+            </div>
+
+            <button id="checkPassword">
+                Check Password
+            </button>
+
+            <button id="generatePassword">
+                Generate Strong Password
+            </button>
+
+            <p id="generatedPassword"></p>
+
+        </div>
+
+        <p class="notice">
+            ⚠️ Educational note: Password checking happens in your
+            browser. Never enter your real or personal password
+            into an untrusted website.
+        </p>
+
+    </section>
+
+
+    <!-- URL ANALYZER -->
+    <section id="url-checker" class="tool-section">
+
+        <h2>Suspicious URL Analyzer</h2>
+
+        <p>
+            Examine website addresses for common suspicious patterns.
+        </p>
+
+        <div class="tool-panel">
+
+            <label for="urlInput">Enter a website URL</label>
+
+            <input
+                type="text"
+                id="urlInput"
+                placeholder="https://example.com"
+            >
+
+            <button id="analyzeURL">
+                Analyze URL
+            </button>
+
+            <div id="urlResult">
+                Analysis results will appear here.
+            </div>
+
+        </div>
+
+        <p class="notice">
+            ⚠️ Educational note: This tool checks basic URL patterns.
+            It does not verify a website's actual reputation or guarantee
+            that a website is safe.
+        </p>
+
+    </section>
+
+
+    <!-- PHISHING SIMULATOR -->
+    <section id="phishing" class="tool-section">
+
+        <h2>Phishing Attack Simulator</h2>
+
+        <p>
+            Learn to identify suspicious emails through safe,
+            educational examples.
+        </p>
+
+        <div class="tool-panel">
+
+            <h3>Example Email</h3>
+
+            <p><strong>From:</strong> security-alert@example.test</p>
+
+            <p><strong>Subject:</strong> Urgent! Your account will be blocked!</p>
+
+            <p>
+                Your account has been suspended.
+                Click this link immediately to verify your account
+                and avoid losing access.
+            </p>
+
+            <p>Is this email suspicious?</p>
+
+            <button id="phishingYes">Yes, suspicious</button>
+
+            <button id="phishingNo">No, safe</button>
+
+            <div id="phishingResult"></div>
+
+        </div>
+
+        <p class="notice">
+            ⚠️ Educational note: This is a simulated example.
+            No real emails are sent and no real accounts are accessed.
+        </p>
+
+    </section>
+
+
+    <!-- SECURITY ASSESSMENT -->
+    <section id="assessment" class="tool-section">
+
+        <h2>Personal Security Assessment</h2>
+
+        <p>Check your basic online safety habits.</p>
+
+        <div class="tool-panel">
+
+            <div id="assessmentQuestions"></div>
+
+            <button id="submitAssessment">
+                Evaluate My Security
+            </button>
+
+            <div id="assessmentResult"></div>
+
+        </div>
+
+        <p class="notice">
+            ⚠️ Educational note: This assessment provides general
+            recommendations. It is not a professional security audit.
+        </p>
+
+    </section>
+
+
+    <!-- LEARNING CENTRE -->
+    <section id="learning" class="tool-section">
+
+        <h2>Cybersecurity Learning Centre</h2>
+
+        <p>Understand common online threats and how to prevent them.</p>
+
+        <div class="tool-grid">
+
+            <div class="tool-card">
+                <span>🦠</span>
+                <h3>Malware</h3>
+                <p>Learn how malicious software can affect devices.</p>
+            </div>
+
+            <div class="tool-card">
+                <span>🎣</span>
+                <h3>Phishing</h3>
+                <p>Understand how attackers trick people into sharing information.</p>
+            </div>
+
+            <div class="tool-card">
+                <span>🔑</span>
+                <h3>Password Attacks</h3>
+                <p>Learn about weak passwords and common password attacks.</p>
+            </div>
+
+            <div class="tool-card">
+                <span>🛡️</span>
+                <h3>Online Protection</h3>
+                <p>Discover ways to protect your personal information.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DISCLAIMER -->
+    <section id="disclaimer" class="tool-section">
+
+        <h2>Disclaimer & Privacy Notice</h2>
+
+        <div class="notice">
+            <h3>Educational Purpose</h3>
+            <p>
+                CyberSafe is developed for cybersecurity education
+                and awareness. Its tools provide basic demonstrations
+                and should not replace professional security solutions.
+            </p>
+
+            <h3>Privacy</h3>
+            <p>
+                Do not submit real passwords, confidential information
+                or private data. The initial tools are designed for
+                local browser-based demonstrations.
+            </p>
+
+            <h3>Ethical Use</h3>
+            <p>
+                Use the platform responsibly for learning and
+                authorized security awareness activities only.
+            </p>
+        </div>
+
+    </section>
+
+
+    <footer>
+        <p>© 2026 CyberSafe | Learn. Identify. Prevent.</p>
+        <a href="#disclaimer">Disclaimer & Privacy</a>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
